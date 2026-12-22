@@ -5,6 +5,8 @@ Designed for Computer Architecture education and classroom presentations, it vis
 
 ![DMA Simulator Interface](assets/gui_burst.png)
 
+> **Demo Video:** [Watch Simulation Demo (`assets/demo.mp4`)](https://github.com/Shaon-64/Direct-Memory-Access-Simulator-/blob/main/assets/demo.mp4)
+
 ---
 
 ## Features
