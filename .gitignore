@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+2_CSE211_242D1_ProjectReport/
+DMA_ProjectReport/
+*.zip
