@@ -70,6 +70,12 @@ python dma_simulator.py
 
 ---
 
+## Project Report
+
+The full LaTeX report is in [report/](report/) (compiled PDF: [DMA_Project_Report.pdf](report/DMA_Project_Report.pdf)).
+
+---
+
 ## Tech Stack
 - **Language**: Python 3
 - **GUI & Animation**: PySide6 (`QGraphicsView`, `QGraphicsObject`, `QParallelAnimationGroup`, `QVariantAnimation`)
